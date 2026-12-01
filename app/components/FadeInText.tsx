@@ -8,7 +8,7 @@ export function FadeInText({ text }: { text: string }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 1, ease: 'easeOut' }}
-      className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"
+      className="w-full leading-8 text-zinc-600 dark:text-zinc-400 mb-8"
     >
       {text}
     </motion.h1>
